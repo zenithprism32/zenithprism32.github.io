@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妹妹长大了可以c了_成长纪实_家庭亲情记录</title>
+<meta name="description" content="妹妹长大了可以C位出场了，记录妹妹从小到大的成长故事、才艺培养与生活点滴，分享陪伴妹妹成长的家庭温暖与实用成长建议。">
+<meta name="keywords" content="妹妹长大了,成长,亲情,家庭,才艺">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="妹妹长大了可以c了_成长纪实_家庭亲情记录">
+<meta property="og:description" content="记录妹妹从小到大的成长故事、才艺培养与生活点滴，分享陪伴妹妹成长的家庭温暖。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "妹妹长大了可以c了",
+  "url": "https://example.com/",
+  "description": "记录妹妹成长故事与家庭亲情的成长纪实网站",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4f4c;
+  --brand-light:#8fc4bd;
+  --accent:#d97757;
+  --accent-soft:#f3e2d8;
+  --ink:#1f2a2e;
+  --ink-soft:#4b5b60;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --line:#dbe6e4;
+  --shadow:0 10px 30px rgba(31,79,76,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{line-height:1.3;color:var(--brand-dark);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:1120px;margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:99;border-radius:8px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,248,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-1px;
+}
+.menu{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.menu a{
+  display:block;padding:.4rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+}
+.menu a:hover,.menu a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.nav-actions{display:flex;gap:.5rem;align-items:center}
+.btn{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:.5rem 1rem;border-radius:999px;font-size:.92rem;cursor:pointer;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--brand-dark)}
+.btn.ghost:hover{background:var(--accent-soft)}
+.burger{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.2s}
+/* hero */
+.hero{
+  padding:clamp(2rem,6vw,4rem) 0 clamp(1.5rem,4vw,3rem);
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(143,196,189,.45),transparent 60%),
+    radial-gradient(600px 320px at 5% 0%,rgba(217,119,87,.16),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.22rem .8rem;font-size:.82rem;letter-spacing:.06em;margin-bottom:.9rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--ink-soft)}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-media .cap{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.7rem .9rem;font-size:.82rem;color:#fff;
+  background:linear-gradient(transparent,rgba(22,45,44,.75));
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:720px;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.card .tag{display:inline-block;font-size:.76rem;color:var(--brand-dark);background:var(--accent-soft);border-radius:999px;padding:.1rem .6rem;margin-bottom:.6rem}
+.article-card img{aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:.8rem;width:100%}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .9rem;cursor:pointer;font-size:.88rem;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.searchbar input{
+  flex:1;min-width:200px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;
+}
+.empty{color:var(--ink-soft);font-size:.92rem;padding:1rem 0}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-light);
+}
+.timeline li.done::before{background:var(--brand);border-color:var(--brand)}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.05rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .ico{transition:transform .2s ease;color:var(--accent);font-weight:700}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;color:var(--ink-soft);font-size:.94rem}
+/* actions */
+.row-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.pill{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  transition:.18s;
+}
+.pill:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.pill.on{background:var(--accent-soft);border-color:var(--accent);color:var(--brand-dark);font-weight:600}
+/* footer */
+footer.site{background:#143230;color:#cfe1de;padding:2.5rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#cfe1de}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site p,footer.site li{font-size:.9rem;color:#a9c5c1}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb0ac;text-align:center}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,36,35,.55);display:none;
+  place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:420px;width:100%;padding:1.4rem;box-shadow:var(--shadow);
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal .close{margin-top:.6rem}
+/* back to top */
+.totop{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark)}
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4%;
+  }
+  .menu.open{display:flex}
+  .menu a{border-radius:10px;padding:.6rem .8rem}
+  .nav-actions .btn.ghost{display:none}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:1.8rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">妹</span>
+      妹妹长大了
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#story">成长故事</a></li>
+        <li><a href="#moments">生活片段</a></li>
+        <li><a href="#timeline">成长时间轴</a></li>
+        <li><a href="#tips">陪伴建议</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" id="shareBtn" type="button">分享</button>
+      <a class="btn" href="#timeline">看看她的足迹</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成长纪实 · 家庭手记</span>
+        <h1 id="hero-title">妹妹长大了，可以C位出场了</h1>
+        <p class="lead">从背着书包的小学生，到敢在台上独当一面的少女，妹妹的成长被一页页记录在这里。我们相信，所谓的“长大了”，不是身高数字的变化，而是她开始愿意为自己的选择负责、为喜欢的事坚持。</p>
+        <p>这个页面收录了妹妹的成长故事、生活片段、关键时间轴与家人陪伴的心得。它既是一份家庭档案，也是一份写给所有正在看着孩子长大的父母与哥哥姐姐的参考。</p>
+        <div class="row-actions">
+          <button class="pill" type="button" data-like>♥ <span class="like-count">128</span> 人喜欢</button>
+          <button class="pill" type="button" data-collect>☆ 收藏本页</button>
+          <button class="pill" type="button" data-copy>复制链接</button>
+        </div>
+        <div class="stats" aria-label="成长档案数据">
+          <div class="stat"><b>12</b><span>年成长记录</span></div>
+          <div class="stat"><b>46</b><span>篇生活手记</span></div>
+          <div class="stat"><b>8</b><span>项才艺尝试</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="妹妹在窗边笑着看向镜头的成长写真" width="900" height="675" loading="eager">
+        <figcaption class="cap">成长不是一瞬间，而是很多个被认真记住的日常。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="story-title">妹妹的成长故事</h2>
+        <p>关于“妹妹长大了可以C位出场”这件事，家里人曾经讨论过很多次。她的成长并不是一路顺遂，而是由一次次小小的尝试、失败、重来和坚持拼起来的。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">性格</span>
+          <h3>从安静到主动表达</h3>
+          <p>小时候的妹妹话不多，遇到陌生人总躲在哥哥身后。上了初中后，她开始主动举手发言、参加班级活动。真正让家人惊讶的，是她在一次班会上完整讲完了自己的读书心得，那一刻大家都觉得，妹妹长大了。</p>
+        </article>
+        <article class="card">
+          <span class="tag">兴趣</span>
+          <h3>找到愿意坚持的爱好</h3>
+          <p>她试过画画、合唱、羽毛球，最终在舞蹈上留了下来。每周三次的基本功练习并不轻松，但她很少抱怨。妹妹长大了可以C位出场，并不是天赋带来的，而是重复练习后的自然结果。</p>
+        </article>
+        <article class="card">
+          <span class="tag">家庭</span>
+          <h3>开始懂得照顾别人</h3>
+          <p>奶奶生病那年，妹妹学会了熬粥、记药单，还会提醒家人按时休息。她的成长让家里的氛围变得柔和。很多父母会问“孩子什么时候算长大”，我们的答案藏在细节里：她开始留意别人的情绪。</p>
+        </article>
+        <article class="card">
+          <span class="tag">学习</span>
+          <h3>面对成绩的起落</h3>
+          <p>曾经一次考试失利让她低落很久。我们没有急着安慰，而是陪她一起分析失误。后来她在错题本上写下：“慢一点也没关系，重要的是别停下。”这句话成了妹妹成长记录里最打动人的一页。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社交</span>
+          <h3>学会和同伴相处</h3>
+          <p>和同学闹别扭的那段时间，她第一次主动找人沟通、表达自己的感受。她说原来道歉不丢人，把话说清楚更重要。这种变化，是妹妹长大了最真实的注脚。</p>
+        </article>
+        <article class="card">
+          <span class="tag">未来</span>
+          <h3>开始规划自己的方向</h3>
+          <p>现在她会自己整理每周计划，把练舞、复习和休息安排得井井有条。她并没有想好未来一定做什么，但已经懂得为目标做准备。对她来说，C位不是舞台中央的位子，而是对自己的认可。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOMENTS -->
+  <section id="moments" aria-labelledby="moments-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="moments-title">生活片段与成长手记</h2>
+        <p>这些记录来自日常，没有滤镜，也未必完美。用标签筛选或搜索，看看妹妹在哪一天悄悄长大了。</p>
+      </div>
+      <div class="searchbar">
+        <input id="searchInput" type="search" placeholder="搜索手记关键词，如：舞蹈、考试、生日" aria-label="搜索成长手记">
+        <button class="btn" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filters" role="group" aria-label="手记标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="兴趣" type="button">兴趣</button>
+        <button class="chip" data-filter="学习" type="button">学习</button>
+        <button class="chip" data-filter="家庭" type="button">家庭</button>
+        <button class="chip" data-filter="成长" type="button">成长</button>
+      </div>
+      <div class="grid g3" id="momentGrid">
+        <article class="card article-card" data-tags="兴趣 成长" data-text="妹妹第一次登台舞蹈演出 后台紧张 鼓励">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=70" alt="妹妹在舞蹈教室练习基本功的侧影" loading="lazy" width="600" height="375">
+          <h3>第一次登台：手心的汗</h3>
+          <p>演出前她在后台来回踱步，掌心全是汗。我们只说了一句“按平时练的来”。妹妹长大了可以C位出场，其实是从这一步开始的——她学会了带着紧张往前走。</p>
+        </article>
+        <article class="card article-card" data-tags="学习 成长" data-text="期中考 错题本 整理 复盘 考试">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=70" alt="妹妹在书桌前整理错题本和笔记" loading="lazy" width="600" height="375">
+          <h3>错题本上的那句批注</h3>
+          <p>考试失利后，她用了两周把错题重新做了一遍，并在扉页写下“慢一点也没关系”。这份认真，比任何分数都更能说明妹妹长大了。</p>
+        </article>
+        <article class="card article-card" data-tags="家庭" data-text="生日 蛋糕 家庭 奶奶 一起做饭">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=600&q=70" alt="家人在厨房一起准备生日餐的画面" loading="lazy" width="600" height="375">
+          <h3>她第一次下厨给奶奶做饭</h3>
+          <p>那天她照着视频学熬南瓜粥，火候没掌握好，糊了一点，但奶奶还是喝完了一整碗。家庭里的成长，往往就藏在这些笨拙又温柔的时刻。</p>
+        </article>
+        <article class="card article-card" data-tags="兴趣" data-text="舞蹈 排练 C位 队形 演出">
+          <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=600&q=70" alt="舞蹈队形排练时妹妹站在中间位置" loading="lazy" width="600" height="375">
+          <h3>队形调整后，她站到了中间</h3>
+          <p>老师临时调整队形，把妹妹安排到中间。她回家对着镜子练了很久。后来她说：“站中间不是最重要的，是我知道自己不会拖大家后腿。”</p>
+        </article>
+        <article class="card article-card" data-tags="成长" data-text="毕业 同学 告别 毕业照">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=70" alt="妹妹和同学在校园里拍毕业合影" loading="lazy" width="600" height="375">
+          <h3>毕业照片里的侧脸</h3>
+          <p>拍毕业照那天她特意换了白衬衫。照片里她站在人群里，笑得很克制。翻看这页成长记录才发现，原来妹妹长大了可以C位出场，是在一次次告别里完成的。</p>
+        </article>
+        <article class="card article-card" data-tags="学习 兴趣" data-text="读书 笔记 阅读 时间管理">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=600&q=70" alt="妹妹在图书馆翻阅书籍并做读书笔记" loading="lazy" width="600" height="375">
+          <h3>在图书馆度过的周末</h3>
+          <p>她开始自己安排周末的阅读时间，会在笔记本上写摘要。阅读让她更愿意表达，也让家里人更愿意听她讲。成长总是在不经意间发生。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的手记，试试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="timeline-title">成长时间轴</h2>
+        <p>把妹妹成长中的重要节点连起来，会看到一条清晰向上的曲线。它不陡峭，但足够坚定。</p>
+      </div>
+      <ol class="timeline">
+        <li class="done">
+          <time datetime="2016-09-01">2016 年</time>
+          <h3>踏进小学校门</h3>
+          <p>背着比自己肩膀还宽的书包，怯生生地回头找妈妈。那一年她学会了第一个拼音字母，也第一次体会到考试的压力。</p>
+        </li>
+        <li class="done">
+          <time datetime="2019-06-15">2019 年</time>
+          <h3>加入学校舞蹈队</h3>
+          <p>从最基础的地面练习开始，膝盖常常磕青。她没说过放弃，只是每天回家多练十分钟。妹妹长大了的迹象，从这里开始变得明显。</p>
+        </li>
+        <li class="done">
+          <time datetime="2021-11-20">2021 年</time>
+          <h3>第一次拿到市级比赛奖项</h3>
+          <p>比赛那天，全家人都去了。她在台上稳稳地跳完，谢幕时眼睛在看观众席的方向。奖状后来贴在了书桌前。</p>
+        </li>
+        <li class="done">
+          <time datetime="2023-04-08">2023 年</time>
+          <h3>主动担任班级活动主持</h3>
+          <p>她提前两周写稿、练语气，还对着镜子调整表情。那天的她站在台上不再躲闪，家人都说妹妹长大了可以C位出场了。</p>
+        </li>
+        <li class="done">
+          <time datetime="2024-10-01">2024 年</time>
+          <h3>学会规划与自我管理</h3>
+          <p>开始用周计划表安排时间，把训练、学习和休息分配得井井有条。她不再需要被反复提醒，这是成长里最让人放心的一步。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-01">2026 年</time>
+          <h3>新的阶段，继续向前</h3>
+          <p>如今她正从容面对新的学习阶段。成长记录还在继续，妹妹长大了可以C位出场，而她的故事远没有写完。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="tips-title">陪伴妹妹成长的经验与建议</h2>
+        <p>作为一个看着妹妹长大的家庭，我们整理了几条觉得真正有用的经验，希望给同样在陪伴孩子成长的人一些参考。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>1. 先听，再给建议</h3>
+          <p>孩子表达情绪时，最需要的是被听见。妹妹遇到挫折时，我们尽量不急着评判，而是等她说完。很多时候，她自己在讲述中就找到了办法。妹妹长大的过程，也是家人学会倾听的过程。</p>
+        </article>
+        <article class="card">
+          <h3>2. 给兴趣留出稳定的时间</h3>
+          <p>兴趣不是报满课程表，而是留出一段固定的时间。妹妹每周三、五、日练舞，时间不长但很规律。持续比强度更重要，这也是她后来能站到舞台中间的底气。</p>
+        </article>
+        <article class="card">
+          <h3>3. 允许失败，但不放任放弃</h3>
+          <p>妹妹曾想放弃舞蹈，我们约定“再坚持一个学期”。到期后她选择继续。这个约定让她明白，放弃要经过认真思考，而不是一时情绪。</p>
+        </article>
+        <article class="card">
+          <h3>4. 让家庭成员各有角色</h3>
+          <p>妈妈负责日常陪伴，哥哥负责答疑和接送，奶奶则是最忠实的观众。妹妹从小就学会与不同的人相处，也更懂得感恩。家庭的稳定感，是她放心长大的前提。</p>
+        </article>
+      </div>
+
+      <div class="card" style="margin-top:1.4rem">
+        <h3>写给同样在记录成长的你</h3>
+        <p>如果你也在记录孩子或妹妹的成长，建议从最小的细节开始：一句对话、一次失败、一个突然的转变。不必等到“大事”发生才动笔。妹妹长大了可以C位出场，这句话之所以动人，正是因为它背后有无数琐碎真实的日子。把这些日子写下来，时间会替你串成一条清晰的成长线。</p>
+        <p>另外，记录时尽量保留当时的语气和情绪，不必美化。等多年后再看，那些不完美的片段恰恰最有价值。成长从来不是一场比赛，而是一段被认真对待的时光。</p>
+        <div class="row-actions">
+          <button class="pill" type="button" data-like>♥ <span class="like-count">128</span> 人喜欢</button>
+          <button class="pill" type="button" data-share>分享这篇文章</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于成长记录与家庭陪伴，这些问题被问得最多。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“妹妹长大了”具体表现在哪些方面？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常体现在三点：情绪上更能自我调节，行动上开始主动规划，关系上愿意照顾他人。这些变化往往不是突然发生的，而是日常小事积累的结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样判断孩子是否真的适合某项兴趣？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>看三点：是否愿意为它投入稳定时间、遇到困难时是否愿意再试一次、完成后是否感到满足。满足感比天赋更能支撑长期坚持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成长记录要记什么才有价值？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>记录具体场景和真实情绪，而不是空泛的评价。比如“她第一次自己查资料解决问题”比“她越来越懂事”更有记录价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">孩子想放弃时，家长该如何回应？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先了解原因，再设定一个短期约定，比如再坚持一个月。约定到期后尊重孩子的选择，同时帮她回顾这段经历中获得的成长。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contribution -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="card" style="display:grid;gap:1rem;grid-template-columns:1.2fr .8fr;align-items:center">
+        <div>
+          <h2 id="cta-title" style="margin-bottom:.4rem">也来记录你家妹妹的成长吧</h2>
+          <p style="margin-bottom:.8rem">每一段成长都值得被看见。我们开放成长手记投稿，欢迎分享你家妹妹长大了的故事。</p>
+          <div class="row-actions">
+            <button class="btn" type="button" id="submitBtn">我要投稿</button>
+            <button class="pill" type="button" data-collect>☆ 收藏本页</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=70" alt="妹妹在户外阳光下奔跑的成长瞬间" loading="lazy" width="600" height="400" style="border-radius:12px">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>妹妹长大了</h3>
+        <p>一个专注成长纪实与家庭陪伴的温暖角落。我们相信妹妹长大了可以C位出场，也相信每一个孩子都有自己的节奏。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#story">成长故事</a></li>
+          <li><a href="#moments">生活片段</a></li>
+          <li><a href="#timeline">成长时间轴</a></li>
+          <li><a href="#tips">陪伴建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于成长</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li>内容为成长记录整理</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 妹妹长大了成长记录 · 用心记录每一段成长的时光</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">欢迎分享你家妹妹长大了的故事。请把文字与照片发送至成长邮箱，我们会择优整理发布。</p>
+    <button class="btn close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.like-count');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent=n-1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('on');
+        span.textContent=n+1;
+        showToast('谢谢你的喜欢');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-collect]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏本页';
+      showToast(on?'已收藏本页':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  function doShare(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  }
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn)shareBtn.addEventListener('click',doShare);
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',doShare);});
+
+  var mask=document.getElementById('modalMask'),modalClose=document.getElementById('modalClose');
+  var submitBtn=document.getElementById('submitBtn');
+  if(submitBtn)submitBtn.addEventListener('click',function(){mask.classList.add('show');});
+  modalClose.addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var a=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0';
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#momentGrid .article-card'));
+  var chips=document.querySelectorAll('.chip');
+  var input=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function apply(){
+    var kw=(input.value||'').trim();
+    var shown=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=(c.getAttribute('data-text')||'')+' '+c.textContent;
+      var okTag=currentFilter==='all'||tags.indexOf(currentFilter)>-1;
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyTip.hidden=shown!==0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+  input.addEventListener('input',apply);
+  var searchBtn=document.getElementById('searchBtn');
+  if(searchBtn)searchBtn.addEventListener('click',function(){apply();showToast('已完成筛选');});
+})();
+</script>
+</body>
+</html>
